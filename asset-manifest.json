@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/drowning-dashboard/static/css/main.dcd10a87.css",
+    "main.js": "/drowning-dashboard/static/js/main.5fec11a0.js",
+    "index.html": "/drowning-dashboard/index.html",
+    "main.dcd10a87.css.map": "/drowning-dashboard/static/css/main.dcd10a87.css.map",
+    "main.5fec11a0.js.map": "/drowning-dashboard/static/js/main.5fec11a0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dcd10a87.css",
+    "static/js/main.5fec11a0.js"
+  ]
+}
